@@ -1,0 +1,11 @@
+{
+  "source_run": "fixed-s43",
+  "selection": "highest original validation mean among baseline, time and fixed modes",
+  "validation_mean": 255.6136268958519,
+  "sha256": "220af41024069c70e2a70b46a1aeed6f41c482170df4be55513a04535c62342a",
+  "test_mean": 264.6756367315601,
+  "test_episodes": 20,
+  "landing_rate": 1.0,
+  "landing_on_pad_rate": 1.0,
+  "trained_locally": true
+}

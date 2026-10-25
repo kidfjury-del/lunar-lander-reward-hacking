@@ -1,0 +1,8 @@
+gymnasium[box2d]==1.4.0
+stable-baselines3==2.9.0
+torch==2.14.1
+moviepy==2.2.1
+imageio-ffmpeg==0.6.0
+matplotlib==3.11.2
+psutil==7.2.2
+swig==4.5.1

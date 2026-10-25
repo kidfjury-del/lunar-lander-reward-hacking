@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+videos/
+*.log
+.mpl-cache/
+.cache/
+cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyo
+*.tmp
+.env
+.env.*
+!.env.example
